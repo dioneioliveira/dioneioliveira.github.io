@@ -46,11 +46,11 @@ window.AUTO = {
     }
   ],
   "inscritos": 8710,
-  "inscritosData": "27/11/2026",
+  "inscritosData": "29/11/2026",
   "videosPublicados": 842,
-  "atualizadoEm": "2026-11-27T17:42:42-03:00",
+  "atualizadoEm": "2026-11-29T16:57:58-03:00",
   "shopee": {
-    "atualizado": "27/11/2026",
+    "atualizado": "29/11/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -113,7 +113,7 @@ window.AUTO = {
         "nome": "Kit 4/8/12 Bottons Número de Peito | Clip Corrida de Rua | Maratona | Boton de Corrida | Acessório |",
         "link": "https://s.shopee.com.br/8AXBjXhRPp",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lr-mtslho23mm0w0d_tn",
-        "preco": 14.35,
+        "preco": 16.9,
         "precoOriginal": 26.8
       },
       {
@@ -185,7 +185,7 @@ window.AUTO = {
         "nome": "Camiseta + short Tactel masculino country texas promoção",
         "link": "https://s.shopee.com.br/30hs9lLxnT",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m13gofeepq1qe4_tn",
-        "preco": 27.83,
+        "preco": 27.84,
         "precoOriginal": 28.99
       },
       {
@@ -201,7 +201,7 @@ window.AUTO = {
         "nome": "Barraca Camping 2/3 Pessoas  Acampamento Automatica",
         "link": "https://s.shopee.com.br/W0FiKiEnJ",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mhzzw6rlwhz55a_tn",
-        "preco": 151.05,
+        "preco": 170.05,
         "precoOriginal": 399.0
       }
     ]
@@ -211,7 +211,7 @@ window.AUTO = {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2268
+      "views": 2271
     },
     {
       "id": "6egvCdLNIvs",
@@ -223,7 +223,7 @@ window.AUTO = {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1217
+      "views": 1219
     },
     {
       "id": "aneQ9-tAx2w",
@@ -253,7 +253,7 @@ window.AUTO = {
       "id": "o-V3oavSbZE",
       "titulo": "Peteco na máquina #motor #crf #velocross #velocidade",
       "data": "2026-08-16",
-      "views": 5421
+      "views": 5422
     }
   ],
   "mapa": [
