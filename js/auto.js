@@ -6,7 +6,7 @@ window.AUTO = {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
-      "views": 17
+      "views": 18
     },
     {
       "id": "seGkceVtZT8",
@@ -36,7 +36,7 @@ window.AUTO = {
       "id": "D6YO52AXLQA",
       "titulo": "Deu ruim! Fiz o PIOR Cavalete de Moto pro Vini",
       "data": "2026-08-22",
-      "views": 2145
+      "views": 2146
     },
     {
       "id": "VktrnwkYI6Y",
@@ -45,12 +45,12 @@ window.AUTO = {
       "views": 69
     }
   ],
-  "inscritos": 8710,
-  "inscritosData": "29/11/2026",
+  "inscritos": 8720,
+  "inscritosData": "30/11/2026",
   "videosPublicados": 842,
-  "atualizadoEm": "2026-11-29T16:57:58-03:00",
+  "atualizadoEm": "2026-11-30T22:09:17-03:00",
   "shopee": {
-    "atualizado": "29/11/2026",
+    "atualizado": "30/11/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -73,7 +73,7 @@ window.AUTO = {
         "nome": "Isotônico Hydramaxi Display 25 Sachês Sudract Repositor Eletrólitos Corrida Cross Pedal Endurance",
         "link": "https://s.shopee.com.br/2BFybmcq6C",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rcdr-lsw07la7309bc0_tn",
-        "preco": 61.71,
+        "preco": 62.9,
         "precoOriginal": 64.95
       },
       {
@@ -81,7 +81,7 @@ window.AUTO = {
         "nome": "Gel Carb Go Recovery Atlhetica Energia Endurance Cx 10x30g",
         "link": "https://s.shopee.com.br/3qOCajDFrv",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfge-m462yym75hvs75_tn",
-        "preco": 34.52,
+        "preco": 34.9,
         "precoOriginal": 36.33
       },
       {
@@ -177,7 +177,7 @@ window.AUTO = {
         "nome": "MODOFO Colchão Inflável Premium Com Bomba Elétrica Recarregável Casal inflável | Solteiro Queen King",
         "link": "https://s.shopee.com.br/111JfFjp6f",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lp-mn9r1b1w0fsy22_tn",
-        "preco": 323.0,
+        "preco": 285.0,
         "precoOriginal": 700.0
       },
       {
