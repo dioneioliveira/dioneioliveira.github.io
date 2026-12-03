@@ -24,7 +24,7 @@ window.AUTO = {
       "id": "qAYhg_rZMl0",
       "titulo": "A SURPRESA DO CANAL FICOU TOP! 🔥 Só Falta a Moto! 🏁",
       "data": "2026-10-24",
-      "views": 242
+      "views": 243
     },
     {
       "id": "QCZZIPjLC6s",
@@ -46,11 +46,11 @@ window.AUTO = {
     }
   ],
   "inscritos": 8720,
-  "inscritosData": "30/11/2026",
+  "inscritosData": "03/12/2026",
   "videosPublicados": 842,
-  "atualizadoEm": "2026-11-30T22:09:17-03:00",
+  "atualizadoEm": "2026-12-03T11:32:33-03:00",
   "shopee": {
-    "atualizado": "30/11/2026",
+    "atualizado": "03/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -65,7 +65,7 @@ window.AUTO = {
         "nome": "LIQUIDZ® - Eletrólitos Zero Açúcares - Sabor Limonada Tropical  - Kit 1 Caixa - 14 sachês",
         "link": "https://s.shopee.com.br/2LZOo7xKK1",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m1-mn0dz89j4a9t0f_tn",
-        "preco": 78.68,
+        "preco": 99.66,
         "precoOriginal": 159.0
       },
       {
@@ -73,7 +73,7 @@ window.AUTO = {
         "nome": "Isotônico Hydramaxi Display 25 Sachês Sudract Repositor Eletrólitos Corrida Cross Pedal Endurance",
         "link": "https://s.shopee.com.br/2BFybmcq6C",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rcdr-lsw07la7309bc0_tn",
-        "preco": 62.9,
+        "preco": 61.71,
         "precoOriginal": 64.95
       },
       {
@@ -81,7 +81,7 @@ window.AUTO = {
         "nome": "Gel Carb Go Recovery Atlhetica Energia Endurance Cx 10x30g",
         "link": "https://s.shopee.com.br/3qOCajDFrv",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfge-m462yym75hvs75_tn",
-        "preco": 34.9,
+        "preco": 34.52,
         "precoOriginal": 36.33
       },
       {
@@ -97,7 +97,7 @@ window.AUTO = {
         "nome": "Kit 3 pares de Manguito Segunda Pele - Proteção Solar Manguito corrida volei",
         "link": "https://s.shopee.com.br/4qGjmMf6A9",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m75afsoebq7beb_tn",
-        "preco": 21.0,
+        "preco": 22.05,
         "precoOriginal": 35.0
       },
       {
@@ -193,7 +193,7 @@ window.AUTO = {
         "nome": "Barraca Camping Automatica 3-4 Pessoas Acampamento 215*215*145cm JOYFOX FORESTDOG",
         "link": "https://s.shopee.com.br/3B10t52WVv",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m7vojm6kydkydc_tn",
-        "preco": 180.5,
+        "preco": 190.0,
         "precoOriginal": 699.0
       },
       {
@@ -211,49 +211,49 @@ window.AUTO = {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2271
+      "views": 2277
     },
     {
       "id": "6egvCdLNIvs",
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
-      "views": 1808
+      "views": 1809
     },
     {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1219
+      "views": 1221
     },
     {
       "id": "aneQ9-tAx2w",
       "titulo": "Meu filho VIROU CAPIVARA no Parque Barigui! 😱🦫 #shorts #capivara #curitiba",
       "data": "2026-11-08",
-      "views": 1209
+      "views": 1210
     },
     {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 97
+      "views": 99
     },
     {
       "id": "w7RgQERda8Y",
       "titulo": "Treininho de 8 sem a grande moto #minimoto",
       "data": "2026-09-02",
-      "views": 1313
+      "views": 1315
     },
     {
       "id": "Z9E4nDjeMqQ",
       "titulo": "Nóis no paredão #minimoto #dianormal #paredão #velocross",
       "data": "2026-08-30",
-      "views": 1017
+      "views": 1019
     },
     {
       "id": "o-V3oavSbZE",
       "titulo": "Peteco na máquina #motor #crf #velocross #velocidade",
       "data": "2026-08-16",
-      "views": 5422
+      "views": 5423
     }
   ],
   "mapa": [
