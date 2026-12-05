@@ -6,7 +6,7 @@ window.AUTO = {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
-      "views": 18
+      "views": 19
     },
     {
       "id": "seGkceVtZT8",
@@ -24,7 +24,7 @@ window.AUTO = {
       "id": "qAYhg_rZMl0",
       "titulo": "A SURPRESA DO CANAL FICOU TOP! 🔥 Só Falta a Moto! 🏁",
       "data": "2026-10-24",
-      "views": 243
+      "views": 244
     },
     {
       "id": "QCZZIPjLC6s",
@@ -36,21 +36,21 @@ window.AUTO = {
       "id": "D6YO52AXLQA",
       "titulo": "Deu ruim! Fiz o PIOR Cavalete de Moto pro Vini",
       "data": "2026-08-22",
-      "views": 2146
+      "views": 2148
     },
     {
       "id": "VktrnwkYI6Y",
       "titulo": "Tentei Baixar de 1 Minuto e QUASE deu ruim!",
       "data": "2026-08-11",
-      "views": 69
+      "views": 70
     }
   ],
   "inscritos": 8720,
   "inscritosData": "03/12/2026",
   "videosPublicados": 842,
-  "atualizadoEm": "2026-12-03T11:32:33-03:00",
+  "atualizadoEm": "2026-12-05T16:54:21-03:00",
   "shopee": {
-    "atualizado": "03/12/2026",
+    "atualizado": "05/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -105,7 +105,7 @@ window.AUTO = {
         "nome": "Óculos De Sol Fotocromáticos Uv400 Para Ciclismo , Corrida , Direção , Esportes Ao Ar Livre",
         "link": "https://s.shopee.com.br/8Kqbwf8wFX",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-82594-mubs4frbjg8x4b_tn",
-        "preco": 20.78,
+        "preco": 26.18,
         "precoOriginal": 28.0
       },
       {
@@ -211,49 +211,49 @@ window.AUTO = {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2277
+      "views": 2279
     },
     {
       "id": "6egvCdLNIvs",
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
-      "views": 1809
+      "views": 1810
     },
     {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1221
+      "views": 1222
     },
     {
       "id": "aneQ9-tAx2w",
       "titulo": "Meu filho VIROU CAPIVARA no Parque Barigui! 😱🦫 #shorts #capivara #curitiba",
       "data": "2026-11-08",
-      "views": 1210
+      "views": 1211
     },
     {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 99
+      "views": 100
     },
     {
       "id": "w7RgQERda8Y",
       "titulo": "Treininho de 8 sem a grande moto #minimoto",
       "data": "2026-09-02",
-      "views": 1315
+      "views": 1317
     },
     {
       "id": "Z9E4nDjeMqQ",
       "titulo": "Nóis no paredão #minimoto #dianormal #paredão #velocross",
       "data": "2026-08-30",
-      "views": 1019
+      "views": 1021
     },
     {
       "id": "o-V3oavSbZE",
       "titulo": "Peteco na máquina #motor #crf #velocross #velocidade",
       "data": "2026-08-16",
-      "views": 5423
+      "views": 5424
     }
   ],
   "mapa": [
