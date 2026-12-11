@@ -3,6 +3,12 @@
 window.AUTO = {
   "videos": [
     {
+      "id": "5qBQrs54464",
+      "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
+      "data": "2026-12-05",
+      "views": 113
+    },
+    {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
@@ -12,7 +18,7 @@ window.AUTO = {
       "id": "seGkceVtZT8",
       "titulo": "QUASE NÃO CONSEGUI! 5KM DE PURA SUBIDA EM ARAUCÁRIA",
       "data": "2026-11-13",
-      "views": 20
+      "views": 21
     },
     {
       "id": "kvB96yKkHc8",
@@ -30,27 +36,15 @@ window.AUTO = {
       "id": "QCZZIPjLC6s",
       "titulo": "AINDA SEM MOTOR? 🏁 Entregamos as Últimas Peças! | Rumo ao Pódio #8",
       "data": "2026-10-15",
-      "views": 218
-    },
-    {
-      "id": "D6YO52AXLQA",
-      "titulo": "Deu ruim! Fiz o PIOR Cavalete de Moto pro Vini",
-      "data": "2026-08-22",
-      "views": 2148
-    },
-    {
-      "id": "VktrnwkYI6Y",
-      "titulo": "Tentei Baixar de 1 Minuto e QUASE deu ruim!",
-      "data": "2026-08-11",
-      "views": 70
+      "views": 220
     }
   ],
-  "inscritos": 8720,
-  "inscritosData": "03/12/2026",
-  "videosPublicados": 842,
-  "atualizadoEm": "2026-12-05T16:54:21-03:00",
+  "inscritos": 8730,
+  "inscritosData": "11/12/2026",
+  "videosPublicados": 845,
+  "atualizadoEm": "2026-12-11T02:21:44-03:00",
   "shopee": {
-    "atualizado": "05/12/2026",
+    "atualizado": "11/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -65,7 +59,7 @@ window.AUTO = {
         "nome": "LIQUIDZ® - Eletrólitos Zero Açúcares - Sabor Limonada Tropical  - Kit 1 Caixa - 14 sachês",
         "link": "https://s.shopee.com.br/2LZOo7xKK1",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m1-mn0dz89j4a9t0f_tn",
-        "preco": 99.66,
+        "preco": 79.71,
         "precoOriginal": 159.0
       },
       {
@@ -105,8 +99,8 @@ window.AUTO = {
         "nome": "Óculos De Sol Fotocromáticos Uv400 Para Ciclismo , Corrida , Direção , Esportes Ao Ar Livre",
         "link": "https://s.shopee.com.br/8Kqbwf8wFX",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-82594-mubs4frbjg8x4b_tn",
-        "preco": 26.18,
-        "precoOriginal": 28.0
+        "preco": 26.37,
+        "precoOriginal": 34.0
       },
       {
         "id": "58219538006",
@@ -121,7 +115,7 @@ window.AUTO = {
         "nome": "Óculos de Sol Polarizado para Corrida: Conforto, Estilo e Proteção para Seus Treinos!",
         "link": "https://s.shopee.com.br/9V2ZJk0Z6h",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7reph-m80vsgjxza8y84_tn",
-        "preco": 24.9,
+        "preco": 27.9,
         "precoOriginal": 80.0
       },
       {
@@ -129,7 +123,7 @@ window.AUTO = {
         "nome": "Placa Decorativa \"Melhores Tempos\" Corrida  de rua - Modular e Atualizável",
         "link": "https://s.shopee.com.br/9APiv3GupA",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-82590-mtyoa88m9xjb11_tn",
-        "preco": 45.9,
+        "preco": 123.41,
         "precoOriginal": 129.9
       },
       {
@@ -163,14 +157,6 @@ window.AUTO = {
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8nrz9gvfe9u4b_tn",
         "preco": 33.37,
         "precoOriginal": 41.86
-      },
-      {
-        "id": "22798668045",
-        "nome": "Mesa Dobrável Ajustável Portátil 120x60cm Branca para Camping Praia Churrasco",
-        "link": "https://s.shopee.com.br/8pfn0xlUmh",
-        "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7ra29-mbfkvjg8qfm557_tn",
-        "preco": 236.55,
-        "precoOriginal": 399.0
       },
       {
         "id": "58256286551",
@@ -208,52 +194,58 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "7kE2ftiejNY",
+      "titulo": "Essa doeu #monimoto #velocross #humor",
+      "data": "2026-12-10",
+      "views": 1525
+    },
+    {
+      "id": "DdJmsyWzW6Y",
+      "titulo": "#tomepoeira #velocross",
+      "data": "2026-12-06",
+      "views": 13479
+    },
+    {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2279
+      "views": 2290
     },
     {
       "id": "6egvCdLNIvs",
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
-      "views": 1810
+      "views": 1813
     },
     {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1222
+      "views": 1225
     },
     {
       "id": "aneQ9-tAx2w",
       "titulo": "Meu filho VIROU CAPIVARA no Parque Barigui! 😱🦫 #shorts #capivara #curitiba",
       "data": "2026-11-08",
-      "views": 1211
+      "views": 1214
     },
     {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 100
+      "views": 105
     },
     {
       "id": "w7RgQERda8Y",
       "titulo": "Treininho de 8 sem a grande moto #minimoto",
       "data": "2026-09-02",
-      "views": 1317
+      "views": 1319
     },
     {
       "id": "Z9E4nDjeMqQ",
       "titulo": "Nóis no paredão #minimoto #dianormal #paredão #velocross",
       "data": "2026-08-30",
       "views": 1021
-    },
-    {
-      "id": "o-V3oavSbZE",
-      "titulo": "Peteco na máquina #motor #crf #velocross #velocidade",
-      "data": "2026-08-16",
-      "views": 5424
     }
   ],
   "mapa": [
@@ -296,8 +288,11 @@ window.AUTO = {
   ],
   "mapaVistos": [
     "0dNYV8zO_kE",
+    "5qBQrs54464",
     "6egvCdLNIvs",
+    "7kE2ftiejNY",
     "D6YO52AXLQA",
+    "DdJmsyWzW6Y",
     "JhVqS-3RGVE",
     "QCZZIPjLC6s",
     "QOQNJqPerm4",
@@ -337,6 +332,7 @@ window.AUTO = {
       "lng": -49.40512,
       "local": "PR"
     },
-    "Local: Parque da Samae, São Bento do Sul, Santa Catarina": null
+    "Local: Parque da Samae, São Bento do Sul, Santa Catarina": null,
+    "Oficina: BL Motos Racing": null
   }
 };
