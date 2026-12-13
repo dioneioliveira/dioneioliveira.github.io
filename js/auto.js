@@ -6,7 +6,7 @@ window.AUTO = {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 113
+      "views": 121
     },
     {
       "id": "oVGQoarIWKU",
@@ -42,9 +42,9 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-11T02:21:44-03:00",
+  "atualizadoEm": "2026-12-13T00:57:37-03:00",
   "shopee": {
-    "atualizado": "11/12/2026",
+    "atualizado": "13/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -91,7 +91,7 @@ window.AUTO = {
         "nome": "Kit 3 pares de Manguito Segunda Pele - Proteção Solar Manguito corrida volei",
         "link": "https://s.shopee.com.br/4qGjmMf6A9",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m75afsoebq7beb_tn",
-        "preco": 22.05,
+        "preco": 22.25,
         "precoOriginal": 35.0
       },
       {
@@ -194,22 +194,28 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "OOZxq0koNOk",
+      "titulo": "E por isso que a gente grava vídeo #humor #react",
+      "data": "2026-12-12",
+      "views": 261
+    },
+    {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1525
+      "views": 1542
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13479
+      "views": 13558
     },
     {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2290
+      "views": 2301
     },
     {
       "id": "6egvCdLNIvs",
@@ -233,19 +239,13 @@ window.AUTO = {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 105
+      "views": 106
     },
     {
       "id": "w7RgQERda8Y",
       "titulo": "Treininho de 8 sem a grande moto #minimoto",
       "data": "2026-09-02",
       "views": 1319
-    },
-    {
-      "id": "Z9E4nDjeMqQ",
-      "titulo": "Nóis no paredão #minimoto #dianormal #paredão #velocross",
-      "data": "2026-08-30",
-      "views": 1021
     }
   ],
   "mapa": [
@@ -294,6 +294,7 @@ window.AUTO = {
     "D6YO52AXLQA",
     "DdJmsyWzW6Y",
     "JhVqS-3RGVE",
+    "OOZxq0koNOk",
     "QCZZIPjLC6s",
     "QOQNJqPerm4",
     "V1_XdDOT1wc",
