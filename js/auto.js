@@ -3,10 +3,16 @@
 window.AUTO = {
   "videos": [
     {
+      "id": "To6LGComR1I",
+      "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
+      "data": "2026-12-14",
+      "views": 19
+    },
+    {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 121
+      "views": 123
     },
     {
       "id": "oVGQoarIWKU",
@@ -42,9 +48,9 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-13T00:57:37-03:00",
+  "atualizadoEm": "2026-12-15T06:31:49-03:00",
   "shopee": {
-    "atualizado": "13/12/2026",
+    "atualizado": "15/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -91,7 +97,7 @@ window.AUTO = {
         "nome": "Kit 3 pares de Manguito Segunda Pele - Proteção Solar Manguito corrida volei",
         "link": "https://s.shopee.com.br/4qGjmMf6A9",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m75afsoebq7beb_tn",
-        "preco": 22.25,
+        "preco": 22.05,
         "precoOriginal": 35.0
       },
       {
@@ -140,7 +146,7 @@ window.AUTO = {
         "link": "https://s.shopee.com.br/6ffmrr9lQM",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m0-moqs50icnfuu53_tn",
         "preco": 284.05,
-        "precoOriginal": 1299.0
+        "precoOriginal": 999.0
       },
       {
         "id": "11123675699",
@@ -197,25 +203,25 @@ window.AUTO = {
       "id": "OOZxq0koNOk",
       "titulo": "E por isso que a gente grava vídeo #humor #react",
       "data": "2026-12-12",
-      "views": 261
+      "views": 282
     },
     {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1542
+      "views": 1551
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13558
+      "views": 13588
     },
     {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2301
+      "views": 2311
     },
     {
       "id": "6egvCdLNIvs",
@@ -240,12 +246,6 @@ window.AUTO = {
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
       "views": 106
-    },
-    {
-      "id": "w7RgQERda8Y",
-      "titulo": "Treininho de 8 sem a grande moto #minimoto",
-      "data": "2026-09-02",
-      "views": 1319
     }
   ],
   "mapa": [
@@ -297,6 +297,7 @@ window.AUTO = {
     "OOZxq0koNOk",
     "QCZZIPjLC6s",
     "QOQNJqPerm4",
+    "To6LGComR1I",
     "V1_XdDOT1wc",
     "VktrnwkYI6Y",
     "Z9E4nDjeMqQ",
@@ -334,6 +335,7 @@ window.AUTO = {
       "local": "PR"
     },
     "Local: Parque da Samae, São Bento do Sul, Santa Catarina": null,
-    "Oficina: BL Motos Racing": null
+    "Oficina: BL Motos Racing": null,
+    "Motódromo Eduardo Rudnick, Piên (PR)": null
   }
 };
