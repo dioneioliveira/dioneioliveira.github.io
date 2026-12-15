@@ -14,7 +14,7 @@ window.SITE = {
     handle: "@dyoliveirayt",
     url: "https://www.youtube.com/@dyoliveirayt",
     instagram: "https://instagram.com/dyoliveirayt",
-    temas: ["Aventuras", "Velocross", "Camping"],
+    temas: ["Camping", "Velocross", "Minimoto", "Corrida de rua"],
     descricao: "Uma vida movida por desafios: velocross, corridas de rua, camping, viagens e aventuras ao ar livre. Toda semana tem vídeo novo com os bastidores, a evolução e as histórias reais de quem acredita que a melhor parte da vida acontece fora de casa.",
     emailParcerias: "", // opcional: preencha para mostrar um e-mail no lugar do Instagram
 
@@ -155,6 +155,18 @@ window.SITE = {
     { id: "bkSOFqZ3OQM", titulo: "Trilha fácil até a segunda cachoeira · Fazenda Evaristo", categoria: "Trilha" },
     { id: "ffcygKWyPGs", titulo: "Fiz a trilha sozinho no último dia de camping · Fazenda Evaristo", categoria: "Camping" },
     { id: "h5oAkfEVEg0", titulo: "A cachoeira mais bonita da fazenda! (Camping + Trilha) · Parte 1", categoria: "Camping" }
+  ],
+
+  /* SÉRIES DO CANAL (cards grandes com capa, antes das playlists)
+     capa: imagem 16:9 em assets/. playlist: ID da playlist no YouTube (vazio = "episódios em breve").
+     link: âncora ou endereço extra (ex.: "#temporada"). cor: cor de destaque do card. novo: true mostra a etiqueta "Nova série". */
+  series: [
+    { titulo: "Rumo ao Pódio", tema: "Velocross", subtitulo: "Série · Temporada 2026", capa: "assets/serie-rumo-ao-podio.webp", cor: "#FF7A00",
+      descricao: "A preparação do Vini (17) para as corridas de velocross: treinos no CT, ajustes na moto, largadas e os dias de prova, até o pódio.",
+      meta: ["Piloto 17", "Velocross"], playlist: "PLiUWjZvr3mm-7w-Ct2Dlx6cjW058Ggu1M", link: "#temporada", novo: true },
+    { titulo: "Rumo ao Sub 20", tema: "Corrida 5K", subtitulo: "Série · Tempo de preparação", capa: "assets/serie-rumo-ao-sub20.webp", cor: "#C6FF00",
+      descricao: "A meta é correr 5 km em menos de 20 minutos: 19:59, no pace de 3:59 por km. Treinos, testes e provas até quebrar essa barreira.",
+      meta: ["Meta 19:59", "Pace 3:59/km", "Atual 20:12"], playlist: "", link: "", novo: true }
   ],
 
   playlists: [

@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://dioneioliveira.github.io/assets/compartilhar.jpg">
 <link rel="canonical" href="https://dioneioliveira.github.io/">
-<link rel="icon" href="assets/avatar.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -42,7 +42,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#topo" aria-label="DYOLIVEIRAYT, início">
-      <img src="assets/logo-wordmark-strip.jpg" alt="DYOLIVEIRAYT" width="900" height="165">
+      <img src="assets/logo-faixa.png" alt="DYOLIVEIRAYT" width="900" height="106">
     </a>
     <nav class="nav" aria-label="Seções">
       <a href="#roleta">Roleta</a>
@@ -81,6 +81,12 @@
   <!-- HERO -->
   <section class="hero" aria-label="Apresentação">
     <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-banner">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/banner-canal-celular.jpg" width="1140" height="570">
+        <img src="assets/banner-canal-faixa.jpg" alt="Banner do canal DYOLIVEIRAYT, aventura em família: camping, velocross, minimoto e corrida de rua" width="2000" height="530" fetchpriority="high">
+      </picture>
+    </div>
     <div class="wrap hero-grid">
       <div class="hero-text">
         <p class="hero-kicker" id="heroKicker">Aventuras <i></i> Velocross <i></i> Camping</p>
@@ -98,7 +104,10 @@
         </div>
       </div>
       <div class="hero-logo">
-        <img src="assets/logo-neon.jpg" alt="Logo DYOLIVEIRAYT: piloto de velocross saltando ao lado de uma barraca com fogueira" width="900" height="541">
+        <picture>
+          <source srcset="assets/logo-canal.webp" type="image/webp">
+          <img src="assets/logo-canal.png" alt="Logo DYOLIVEIRAYT: a família no camping, no velocross, na minimoto e na corrida de rua" width="900" height="900">
+        </picture>
       </div>
     </div>
 
@@ -134,7 +143,7 @@
   <section class="section section-wheel" id="roleta">
     <div class="wrap wheel-grid">
       <div class="telao-topo" aria-hidden="true">
-        <img src="assets/logo-wordmark-strip.jpg" alt="" width="900" height="165">
+        <img src="assets/logo-faixa.png" alt="" width="900" height="106">
         <div class="telao-botoes">
           <button type="button" class="btn btn-small" id="telaoVerde">Fundo verde</button>
           <button type="button" class="btn btn-small btn-ghost" id="telaoSair">Sair (Esc)</button>
@@ -276,6 +285,8 @@
         <h2>Escolha a sua <em>aventura</em></h2>
         <p class="sec-lead">Cada playlist é um tipo de rolê. Toque para abrir no YouTube.</p>
       </header>
+      <div class="series-cards" id="seriesCards"></div>
+      <h3 class="pl-titulo">Todas as playlists</h3>
       <div class="playlists" id="playlists"></div>
     </div>
   </section>

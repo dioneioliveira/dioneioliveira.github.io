@@ -896,6 +896,18 @@
   /* ------------------------------------------------------------------ */
   /* Playlists                                                             */
   /* ------------------------------------------------------------------ */
+  $("#seriesCards").innerHTML = (S.series || []).map(function (sr) {
+    var url = sr.playlist ? playlistUrl(sr.playlist) : "";
+    var cor = /^#[0-9a-f]{3,8}$/i.test(sr.cor || "") ? sr.cor : "";
+    var capa = '<img src="' + esc(asset(sr.capa)) + '" alt="Capa da série ' + esc(sr.titulo) + '" loading="lazy" width="1280" height="720">' + (sr.novo ? '<span class="serie-novo">Nova série</span>' : "");
+    return '<article class="serie"' + (cor ? ' style="--serie-cor:' + cor + '"' : "") + ">" +
+      (url ? '<a class="serie-capa" href="' + esc(url) + '" target="_blank" rel="noopener">' + capa + "</a>" : '<div class="serie-capa">' + capa + "</div>") +
+      '<div class="serie-txt"><span class="serie-tema">' + esc(sr.tema || "") + "</span><h3>" + esc(sr.titulo) + (sr.subtitulo ? "<small>" + esc(sr.subtitulo) + "</small>" : "") + "</h3>" +
+      (sr.descricao ? "<p>" + esc(sr.descricao) + "</p>" : "") +
+      ((sr.meta || []).length ? '<div class="serie-meta">' + sr.meta.map(function (m) { return "<span>" + esc(m) + "</span>"; }).join("") + "</div>" : "") +
+      '<div class="serie-acoes">' + (url ? '<a class="btn btn-red btn-small" href="' + esc(url) + '" target="_blank" rel="noopener">Assistir episódios</a>' : '<span class="btn btn-small btn-ghost" aria-disabled="true">Episódios em breve</span>') +
+      (sr.link ? '<a class="btn btn-small btn-ghost" href="' + esc(sr.link) + '">' + (sr.link.charAt(0) === "#" ? "Ver no site" : "Saiba mais") + "</a>" : "") + "</div></div></article>";
+  }).join("");
   $("#playlists").innerHTML = (S.playlists || []).map(function (p) {
     return '<a class="pl" href="' + esc(playlistUrl(p.id)) + '" target="_blank" rel="noopener"><b>' + esc(p.nome) +
       '</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>';

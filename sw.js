@@ -1,9 +1,9 @@
 /* Service worker do site DYOLIVEIRAYT: permite instalar como app e abrir com sinal fraco.
    Páginas, scripts e estilos: busca sempre a versão nova e usa a guardada só sem internet.
    Imagens do próprio site: usa a guardada na hora e atualiza em segundo plano. */
-var CACHE = "dy-v2";
+var CACHE = "dy-v3";
 var BASE = ["./", "index.html", "css/style.css", "js/config.js", "js/auto.js", "js/roleta-cenas.js", "js/carregar.js", "js/app.js",
-  "assets/logo-neon.jpg", "assets/logo-wordmark-strip.jpg", "assets/moto-velocross.png", "assets/app/icone-192.png"];
+  "assets/logo-canal.webp", "assets/logo-faixa.png", "assets/moto-velocross.png", "assets/app/icone-192.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BASE); }).then(function () { return self.skipWaiting(); }));

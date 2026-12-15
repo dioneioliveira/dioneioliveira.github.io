@@ -6,7 +6,7 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 19
+      "views": 16
     },
     {
       "id": "5qBQrs54464",
@@ -48,7 +48,7 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-15T06:31:49-03:00",
+  "atualizadoEm": "2026-12-15T06:56:38-03:00",
   "shopee": {
     "atualizado": "15/12/2026",
     "itens": [
