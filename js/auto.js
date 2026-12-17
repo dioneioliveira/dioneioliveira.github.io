@@ -6,13 +6,13 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 16
+      "views": 74
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 123
+      "views": 124
     },
     {
       "id": "oVGQoarIWKU",
@@ -48,9 +48,9 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-15T06:56:38-03:00",
+  "atualizadoEm": "2026-12-17T14:40:35-03:00",
   "shopee": {
-    "atualizado": "15/12/2026",
+    "atualizado": "17/12/2026",
     "itens": [
       {
         "id": "58265164148",
@@ -65,7 +65,7 @@ window.AUTO = {
         "nome": "LIQUIDZ® - Eletrólitos Zero Açúcares - Sabor Limonada Tropical  - Kit 1 Caixa - 14 sachês",
         "link": "https://s.shopee.com.br/2LZOo7xKK1",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m1-mn0dz89j4a9t0f_tn",
-        "preco": 79.71,
+        "preco": 79.7,
         "precoOriginal": 159.0
       },
       {
@@ -89,8 +89,8 @@ window.AUTO = {
         "nome": "Kit 3 Óculos Polarizado UV400 Esportivo Masculino Feminino Corrida Ciclismo Praia Alta Proteção",
         "link": "https://s.shopee.com.br/40hcmrhOTr",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-81zvj-mn1soy7dh5oh88_tn",
-        "preco": 35.39,
-        "precoOriginal": 35.39
+        "preco": 37.16,
+        "precoOriginal": 37.16
       },
       {
         "id": "20498074322",
@@ -169,8 +169,8 @@ window.AUTO = {
         "nome": "MODOFO Colchão Inflável Premium Com Bomba Elétrica Recarregável Casal inflável | Solteiro Queen King",
         "link": "https://s.shopee.com.br/111JfFjp6f",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lp-mn9r1b1w0fsy22_tn",
-        "preco": 285.0,
-        "precoOriginal": 700.0
+        "preco": 332.5,
+        "precoOriginal": 900.0
       },
       {
         "id": "23793406757",
@@ -203,19 +203,19 @@ window.AUTO = {
       "id": "OOZxq0koNOk",
       "titulo": "E por isso que a gente grava vídeo #humor #react",
       "data": "2026-12-12",
-      "views": 282
+      "views": 285
     },
     {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1551
+      "views": 1555
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13588
+      "views": 13605
     },
     {
       "id": "rNraUs5IWTo",
@@ -227,13 +227,13 @@ window.AUTO = {
       "id": "6egvCdLNIvs",
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
-      "views": 1813
+      "views": 1814
     },
     {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1225
+      "views": 1228
     },
     {
       "id": "aneQ9-tAx2w",
