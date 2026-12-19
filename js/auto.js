@@ -6,13 +6,13 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 74
+      "views": 94
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 124
+      "views": 126
     },
     {
       "id": "oVGQoarIWKU",
@@ -48,10 +48,18 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-17T14:40:35-03:00",
+  "atualizadoEm": "2026-12-19T13:33:43-03:00",
   "shopee": {
-    "atualizado": "17/12/2026",
+    "atualizado": "19/12/2026",
     "itens": [
+      {
+        "id": "58273727502",
+        "nome": "Maçarico Isqueiro Canivete 4 em 1 Multifuncional com Abridor e Chaveiro – Anti-vento, Design Compact",
+        "link": "https://s.shopee.com.br/9KkTSYiov7",
+        "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8258o-mvvethzlperq38_tn",
+        "preco": 27.28,
+        "precoOriginal": 77.96
+      },
       {
         "id": "58265164148",
         "nome": "Clip Button Prendedor de Número de Peito Corrida Maratona Kit 4, 8, 16 ou 32 Peças Reutilizável",
@@ -65,7 +73,7 @@ window.AUTO = {
         "nome": "LIQUIDZ® - Eletrólitos Zero Açúcares - Sabor Limonada Tropical  - Kit 1 Caixa - 14 sachês",
         "link": "https://s.shopee.com.br/2LZOo7xKK1",
         "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m1-mn0dz89j4a9t0f_tn",
-        "preco": 79.7,
+        "preco": 99.66,
         "precoOriginal": 159.0
       },
       {
@@ -203,25 +211,25 @@ window.AUTO = {
       "id": "OOZxq0koNOk",
       "titulo": "E por isso que a gente grava vídeo #humor #react",
       "data": "2026-12-12",
-      "views": 285
+      "views": 286
     },
     {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1555
+      "views": 1556
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13605
+      "views": 13606
     },
     {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2311
+      "views": 2313
     },
     {
       "id": "6egvCdLNIvs",
@@ -233,7 +241,7 @@ window.AUTO = {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1228
+      "views": 1230
     },
     {
       "id": "aneQ9-tAx2w",
