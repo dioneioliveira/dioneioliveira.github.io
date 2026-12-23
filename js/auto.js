@@ -6,13 +6,13 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 105
+      "views": 107
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 137
+      "views": 138
     },
     {
       "id": "oVGQoarIWKU",
@@ -31,28 +31,22 @@ window.AUTO = {
       "titulo": "Minha meia maratona sem prova, sem público e sem desculpa (1:52:58)",
       "data": "2026-11-08",
       "views": 33
-    },
-    {
-      "id": "qAYhg_rZMl0",
-      "titulo": "A SURPRESA DO CANAL FICOU TOP! 🔥 Só Falta a Moto! 🏁",
-      "data": "2026-10-24",
-      "views": 244
     }
   ],
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-21T17:49:37-03:00",
+  "atualizadoEm": "2026-12-23T15:41:27-03:00",
   "shopee": {
-    "atualizado": "21/12/2026",
+    "atualizado": "23/12/2026",
     "itens": [
       {
         "id": "58273727502",
         "nome": "Maçarico Isqueiro Canivete 4 em 1 Multifuncional com Abridor e Chaveiro – Anti-vento, Design Compact",
         "link": "https://s.shopee.com.br/9KkTSYiov7",
         "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8258o-mvvethzlperq38_tn",
-        "preco": 27.28,
-        "precoOriginal": 77.96
+        "preco": 28.49,
+        "precoOriginal": 56.98
       },
       {
         "id": "58265164148",
@@ -167,6 +161,14 @@ window.AUTO = {
         "precoOriginal": 41.86
       },
       {
+        "id": "22798668045",
+        "nome": "Mesa Dobrável Ajustável Portátil 120x60cm Branca para Camping Praia Churrasco",
+        "link": "https://s.shopee.com.br/8pfn0xlUmh",
+        "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7ra29-mbfkvjg8qfm557_tn",
+        "preco": 208.05,
+        "precoOriginal": 299.0
+      },
+      {
         "id": "58256286551",
         "nome": "MODOFO Colchão Inflável Premium Com Bomba Elétrica Recarregável Casal inflável | Solteiro Queen King",
         "link": "https://s.shopee.com.br/111JfFjp6f",
@@ -202,28 +204,34 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "fMMRgv_EwdA",
+      "titulo": "Desafio 3 pontos turístico 1 - SBS",
+      "data": "2026-12-21",
+      "views": 625
+    },
+    {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 6459
+      "views": 10453
     },
     {
       "id": "OOZxq0koNOk",
       "titulo": "E por isso que a gente grava vídeo #humor #react",
       "data": "2026-12-12",
-      "views": 289
+      "views": 290
     },
     {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1558
+      "views": 1559
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13612
+      "views": 13616
     },
     {
       "id": "rNraUs5IWTo",
@@ -241,13 +249,13 @@ window.AUTO = {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1231
+      "views": 1232
     },
     {
       "id": "aneQ9-tAx2w",
       "titulo": "Meu filho VIROU CAPIVARA no Parque Barigui! 😱🦫 #shorts #capivara #curitiba",
       "data": "2026-11-08",
-      "views": 1216
+      "views": 1217
     },
     {
       "id": "0dNYV8zO_kE",
@@ -312,6 +320,7 @@ window.AUTO = {
     "Z9E4nDjeMqQ",
     "aneQ9-tAx2w",
     "b-KreP1RnjM",
+    "fMMRgv_EwdA",
     "kvB96yKkHc8",
     "o-V3oavSbZE",
     "oVGQoarIWKU",
