@@ -6,13 +6,13 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 107
+      "views": 109
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 138
+      "views": 139
     },
     {
       "id": "oVGQoarIWKU",
@@ -36,7 +36,7 @@ window.AUTO = {
   "inscritos": 8730,
   "inscritosData": "11/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-23T15:41:27-03:00",
+  "atualizadoEm": "2026-12-25T15:21:37-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -207,13 +207,13 @@ window.AUTO = {
       "id": "fMMRgv_EwdA",
       "titulo": "Desafio 3 pontos turístico 1 - SBS",
       "data": "2026-12-21",
-      "views": 625
+      "views": 630
     },
     {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 10453
+      "views": 10751
     },
     {
       "id": "OOZxq0koNOk",
@@ -237,7 +237,7 @@ window.AUTO = {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2316
+      "views": 2322
     },
     {
       "id": "6egvCdLNIvs",
@@ -261,7 +261,7 @@ window.AUTO = {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 108
+      "views": 109
     }
   ],
   "mapa": [
