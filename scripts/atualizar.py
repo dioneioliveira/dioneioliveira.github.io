@@ -1,4 +1,4 @@
-"""Atualização automática do site DYOLIVEIRAYT (roda a cada 2 dias).
+"""Atualização automática do site DYOLIVEIRAYT (roda todo dia, por volta das 7h de Brasília).
 
 Busca no YouTube, sem chave de API:
   - os vídeos mais recentes do canal (feed RSS público), separando os Shorts;
@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -101,12 +102,42 @@ def numero_br(texto):
     return int(num.replace(".", "").replace(",", ""))
 
 
+PADROES_INSCRITOS = (
+    r'"content":"([\d.,]+\s*(?:mil|mi|milhão|milhões)?)\s*(?:de\s+)?inscritos?"',
+    r'"subscriberCountText":\{"(?:accessibility":\{"accessibilityData":\{"label":"[^"]*"\}\},"simpleText|simpleText)":"([\d.,]+\s*(?:mil|mi|milhão|milhões)?)\s*(?:de\s+)?inscritos?"',
+    r'"label":"([\d.,]+\s*(?:mil|mi|milhão|milhões)?)\s*(?:de\s+)?inscritos?"',
+    r'([\d.,]+\s*(?:mil|mi|milhão|milhões)?)\s*(?:de\s+)?inscritos?',
+)
+PADROES_VIDEOS = (
+    r'"content":"([\d.,]+)\s*vídeos?"',
+    r'"label":"([\d.,]+)\s*vídeos?"',
+)
+
+
 def estatisticas():
-    _, pagina = baixar("https://www.youtube.com/@%s/videos" % HANDLE)
-    inscritos = re.search(r'"content":"([\d.,]+\s*(?:mil|mi|milhão|milhões)?)\s*inscritos?"', pagina)
-    videos = re.search(r'"content":"([\d.,]+)\s*vídeos?"', pagina)
-    return (numero_br(inscritos.group(1)) if inscritos else None,
-            numero_br(videos.group(1)) if videos else None)
+    """Inscritos e total de vídeos. Tenta a página de vídeos e depois a página inicial do canal,
+    com mais de um formato de texto. Se nada bater, avisa (em vez de falhar calado)."""
+    inscritos = videos = None
+    for url in ("https://www.youtube.com/@%s/videos" % HANDLE, "https://www.youtube.com/@%s" % HANDLE):
+        try:
+            _, pagina = baixar(url)
+        except Exception as e:  # noqa: BLE001
+            print("AVISO: estatísticas: falhou ao abrir", url, "-", e, file=sys.stderr)
+            continue
+        for padrao in PADROES_INSCRITOS:
+            achou = re.search(padrao, pagina)
+            if achou and inscritos is None:
+                inscritos = numero_br(achou.group(1))
+        for padrao in PADROES_VIDEOS:
+            achou = re.search(padrao, pagina)
+            if achou and videos is None:
+                videos = numero_br(achou.group(1))
+        if inscritos is not None and videos is not None:
+            break
+    if inscritos is None:
+        print("AVISO: estatísticas: não achei o número de inscritos na página do canal (o YouTube pode ter mudado o formato). "
+              "Mantendo o valor anterior.", file=sys.stderr)
+    return inscritos, videos
 
 
 # ---------------------------------------------------------------------------
@@ -250,8 +281,18 @@ def vitrine_shopee():
             "https://collshp.com/api/v3/gql/graphql?q=StorefrontProductListQuery", data=corpo,
             headers={"content-type": "application/json;charset=UTF-8", "accept": "application/json",
                      "referer": "https://collshp.com/%s?view=storefront" % VITRINE_SHOPEE, "user-agent": UA})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            resposta = json.loads(r.read())
+        resposta = None
+        for tentativa in range(1, 4):  # a Shopee às vezes responde 403/5xx só de vez em quando: tenta até 3 vezes
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    resposta = json.loads(r.read())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code not in (403, 429, 500, 502, 503, 504) or tentativa == 3:
+                    raise
+                print("AVISO: vitrine Shopee respondeu HTTP %s (tentativa %d de 3); esperando para tentar de novo." % (e.code, tentativa),
+                      file=sys.stderr)
+                time.sleep(20 * tentativa)
         if resposta.get("errors"):
             raise RuntimeError(resposta["errors"][0].get("message"))
         lista = resposta["data"]["storefrontProductList"]
@@ -324,7 +365,7 @@ def main():
     dados["atualizadoEm"] = agora.strftime("%Y-%m-%dT%H:%M:%S-03:00")
 
     conteudo = (
-        "/* Gerado automaticamente por scripts/atualizar.py a cada 2 dias.\n"
+        "/* Gerado automaticamente por scripts/atualizar.py todo dia.\n"
         "   Não edite à mão: o conteúdo fixo do site fica em js/config.js. */\n"
         "window.AUTO = " + json.dumps(dados, ensure_ascii=False, indent=2) + ";\n"
     )

@@ -7,9 +7,10 @@ No ar em **https://dioneioliveira.github.io**
 Todo o conteúdo do site (vídeos, fotos, campings, próxima corrida) fica em `js/config.js`.
 Qualquer mudança enviada para a branch `main` vai ao ar em 1 a 2 minutos.
 
-## Atualização automática a cada 2 dias
+## Atualização automática todo dia
 
-A cada **2 dias, às 9h** (horário de Brasília), o GitHub roda `scripts/atualizar.py`, que:
+Todo dia, por volta das **7h** (horário de Brasília), o GitHub roda `scripts/atualizar.py`
+(o horário é aproximado: o GitHub pode atrasar a execução). Ele:
 
 - busca os vídeos mais recentes do canal (sem os Shorts);
 - atualiza o número de inscritos e o total de vídeos;

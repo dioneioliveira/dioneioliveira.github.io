@@ -2,10 +2,11 @@ name: Atualização automática do site
 
 on:
   schedule:
-    # Acorda todo dia às 9h (horário de Brasília = 12h UTC); o passo "Dia de atualizar?"
-    # deixa seguir só em dias alternados, então o site atualiza a cada 2 dias.
-    - cron: "0 12 * * *"
-  workflow_dispatch: # botão "Run workflow" para rodar na hora (ignora o intervalo de 2 dias)
+    # Todo dia às 7h17 (horário de Brasília = 10h17 UTC).
+    # O minuto 17 é de propósito: o GitHub atrasa muito as tarefas que disparam em horas cheias
+    # (aqui chegaram a rodar 4 a 9 horas depois do marcado quando o horário era 12:00 UTC).
+    - cron: "17 10 * * *"
+  workflow_dispatch: # botão "Run workflow" para rodar na hora
 
 permissions:
   contents: write
@@ -19,31 +20,16 @@ jobs:
   atualizar:
     runs-on: ubuntu-latest
     steps:
-      - name: Dia de atualizar?
-        id: dia
-        run: |
-          # Conta os dias desde 01/01/1970: atualiza nos dias pares, ou seja, a cada 2 dias certinho
-          if [ "${{ github.event_name }}" != "schedule" ] || [ $(( $(date -u +%s) / 86400 % 2 )) -eq 0 ]; then
-            echo "rodar=sim" >> "$GITHUB_OUTPUT"
-          else
-            echo "Hoje não é dia de atualizar (roda a cada 2 dias)."
-            echo "rodar=nao" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/checkout@v4
-        if: steps.dia.outputs.rodar == 'sim'
 
       - uses: actions/setup-python@v5
-        if: steps.dia.outputs.rodar == 'sim'
         with:
           python-version: "3.12"
 
       - name: Buscar vídeos e inscritos no YouTube
-        if: steps.dia.outputs.rodar == 'sim'
         run: python3 scripts/atualizar.py
 
       - name: Salvar e publicar
-        if: steps.dia.outputs.rodar == 'sim'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -55,6 +41,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add js/auto.js
           git commit -m "Atualização automática: vídeos, inscritos e loja ($(TZ=America/Sao_Paulo date +%d/%m/%Y))"
+          # Se alguém publicou algo enquanto o script rodava, junta antes de enviar
+          git pull --rebase origin main
           git push
           # Pede ao GitHub Pages para publicar a versão nova
           curl -sS -X POST \
