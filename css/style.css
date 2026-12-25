@@ -838,3 +838,38 @@ body.em-telao { overflow: hidden; }
 @media (max-width: 860px) { .mural-grid, .sorteio-grid { grid-template-columns: minmax(0, 1fr); } }
 .mural-vazio { column-span: all; break-inside: avoid; }
 .mural-lista:has(.mural-vazio) { columns: auto; }
+
+/* Desafio 2027 */
+.section-challenge {
+  background: radial-gradient(ellipse at 12% 0%, rgba(225, 6, 19, .18), transparent 55%), radial-gradient(ellipse at 95% 100%, rgba(255, 210, 31, .07), transparent 50%);
+  border-block: 1px solid var(--line);
+}
+.challenge-count {
+  display: grid; gap: 2px; justify-items: start; min-width: 220px; padding: 16px 26px 18px;
+  background: linear-gradient(120deg, var(--red) 0 62%, #B0040F 62%); box-shadow: var(--glow);
+}
+.challenge-count .label { color: rgba(255, 255, 255, .88); }
+.challenge-count b { font: 900 italic clamp(3.4rem, 9vw, 5.4rem)/.9 var(--f-display); font-variant-numeric: tabular-nums; }
+.ch-count-sub { font: 700 italic 1.05rem var(--f-display); text-transform: uppercase; letter-spacing: .04em; }
+.challenge-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.challenge {
+  position: relative; overflow: hidden; display: grid; gap: 10px; align-content: start; min-width: 0;
+  padding: 22px 22px 20px; background: var(--surface); border: 1px solid var(--line); transition: border-color .2s, transform .2s;
+}
+.challenge:hover { border-color: var(--red); transform: translateY(-3px); }
+.challenge-feature { grid-column: span 2; border-left: 4px solid var(--red); background: linear-gradient(135deg, #1D0609, #111 70%); }
+.ch-num { position: absolute; right: 14px; top: 2px; font: 900 italic 4.6rem/1 var(--f-display); color: rgba(255, 255, 255, .06); pointer-events: none; }
+.challenge-feature .ch-num { font-size: 6.4rem; color: rgba(225, 6, 19, .22); }
+.ch-kind { position: relative; font: 500 .74rem var(--f-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--red-hot); }
+.challenge h3 { position: relative; font: 800 italic 1.5rem/1.05 var(--f-display); text-transform: uppercase; overflow-wrap: anywhere; }
+.challenge-feature h3 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); }
+.challenge p { position: relative; color: var(--muted); font-size: .98rem; }
+.ch-foot { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 2px; padding-top: 10px; border-top: 1px dashed #333; }
+.ch-status { font: 500 .72rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; padding: 3px 9px; background: var(--surface-2); color: var(--yellow); border: 1px solid var(--line); }
+@media (max-width: 980px) { .challenge-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .challenge-grid { grid-template-columns: minmax(0, 1fr); }
+  .challenge-feature { grid-column: auto; }
+  .challenge-count { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .challenge { transition: none; } .challenge:hover { transform: none; } }

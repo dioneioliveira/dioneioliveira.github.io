@@ -66,6 +66,27 @@ window.SITE = {
     { nome: "Nada?", peso: 1, cor: "#3A3A3A", frase: "Dia de descanso... ou gira de novo?" }
   ],
 
+  /* DESAFIO 2027: bloco logo depois da roleta, com contagem e os desafios do ano.
+     lead: texto de apresentação · inicio/fim: datas da contagem (um ano inteiro de desafio).
+     Cada item de "itens":
+       nome, tipo (etiqueta pequena), texto (uma ou duas frases),
+       status: "Planejado", "Em preparação", "Gravado", "Concluído"...
+       destaque: true deixa o cartão maior (use em um só)
+       video: opcional, código do vídeo do YouTube (mostra o botão "Ver no vídeo")
+     Para esconder o bloco inteiro: aba "O que aparece" do painel (admin.html) ou apague os itens. */
+  desafio2027: {
+    lead: "Em 2027 a gente sai da zona de conforto: eventos de bike, o Desafio Braves e uma viagem de camping por todas as cidades de Santa Catarina. Cada etapa vai ser gravada e contada aqui no canal.",
+    inicio: "2027-01-01T00:00:00-03:00",
+    fim: "2028-01-01T00:00:00-03:00",
+    itens: [
+      { destaque: true, tipo: "Viagem · Santa Catarina", nome: "Um camping em cada cidade de SC", texto: "São 295 cidades e 295 campings. Antes de pegar a estrada, a pré-série: construir um motorhome numa van.", status: "Planejado" },
+      { tipo: "Evento · Indaial", nome: "Bike Maluca", texto: "Um dos dois eventos de bike do ano em Indaial. A gente participa e grava tudo.", status: "Planejado" },
+      { tipo: "Evento · Indaial", nome: "Descida Maluca", texto: "O segundo evento de bike em Indaial. Pelo nome, já dá para imaginar a loucura.", status: "Planejado" },
+      { tipo: "Desafio", nome: "Desafio Braves", texto: "A gente vai correr e documentar tudo, dos treinos ao dia da prova.", status: "Planejado" },
+      { tipo: "Série", nome: "Treinos e preparação", texto: "Simulações, treinos e a evolução episódio a episódio, com a família no meio da bagunça.", status: "Planejado" }
+    ]
+  },
+
   /* SORTEIO PARA INSCRITOS (aba "Sorteio" do site)
      aberto: true mostra a aba; false esconde.
      premio: o que vai ser sorteado. premioImagem: foto do prêmio (ex.: "assets/sorteio.jpg"), opcional.

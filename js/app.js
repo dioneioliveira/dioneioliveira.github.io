@@ -362,6 +362,48 @@
   }).join("");
 
   /* ------------------------------------------------------------------ */
+  /* Desafio 2027: contagem e cartões (dados em config.js → desafio2027)   */
+  /* ------------------------------------------------------------------ */
+  (function () {
+    var D = S.desafio2027 || {}, sec = $("#desafio2027");
+    if (!sec) return;
+    var itens = D.itens || [];
+    if (!itens.length) {
+      sec.hidden = true;
+      var link = $('.nav a[href="#desafio2027"]'); if (link) link.hidden = true;
+      return;
+    }
+    $("#desafioLead").textContent = D.lead || "";
+    $("#desafioSub").href = subUrl;
+
+    // Contagem: antes de 2027 mostra os dias que faltam; durante o ano, o dia do desafio; depois, o total
+    var DIA = 86400000, box = $("#desafioContagem");
+    var ini = Date.parse(D.inicio || "2027-01-01T00:00:00-03:00"), fim = Date.parse(D.fim || "2028-01-01T00:00:00-03:00");
+    if (isNaN(ini) || isNaN(fim) || fim <= ini) { box.hidden = true; } else {
+      var agora = Date.now(), total = Math.round((fim - ini) / DIA), num, rotulo, legenda;
+      if (agora < ini) {
+        num = Math.ceil((ini - agora) / DIA); rotulo = "Contagem regressiva"; legenda = num === 1 ? "dia para começar" : "dias para começar";
+      } else if (agora < fim) {
+        num = Math.floor((agora - ini) / DIA) + 1; rotulo = "Desafio em andamento"; legenda = "dia de " + total;
+      } else {
+        num = total; rotulo = "Desafio concluído"; legenda = "dias de aventura";
+      }
+      box.innerHTML = '<span class="label">' + rotulo + "</span><b>" + num + '</b><span class="ch-count-sub">' + legenda + "</span>";
+    }
+
+    $("#desafioLista").innerHTML = itens.map(function (it, i) {
+      var n = i + 1 < 10 ? "0" + (i + 1) : String(i + 1);
+      return '<li class="challenge' + (it.destaque ? " challenge-feature" : "") + '"><span class="ch-num" aria-hidden="true">' + n + "</span>" +
+        '<span class="ch-kind">' + esc(it.tipo) + "</span><h3>" + esc(it.nome) + "</h3><p>" + esc(it.texto) + "</p>" +
+        (it.status || it.video
+          ? '<div class="ch-foot">' + (it.status ? '<span class="ch-status">' + esc(it.status) + "</span>" : "") +
+            (it.video ? '<button type="button" class="ep-btn" data-video="' + esc(it.video) + '">▶ Ver no vídeo</button>' : "") + "</div>"
+          : "") +
+        "</li>";
+    }).join("");
+  })();
+
+  /* ------------------------------------------------------------------ */
   /* Roleta da aventura: sorteia o tema do próximo vídeo                   */
   /* ------------------------------------------------------------------ */
   (function () {

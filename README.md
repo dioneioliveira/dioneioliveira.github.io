@@ -7,6 +7,9 @@ No ar em **https://dioneioliveira.github.io**
 Todo o conteúdo do site (vídeos, fotos, campings, próxima corrida) fica em `js/config.js`.
 Qualquer mudança enviada para a branch `main` vai ao ar em 1 a 2 minutos.
 
+O bloco **Desafio 2027** (logo depois da roleta, com contagem regressiva) também fica em `js/config.js`, em `desafio2027`:
+troque textos e `status` de cada desafio e, quando o vídeo sair, coloque o código dele em `video` para aparecer o botão "Ver no vídeo".
+
 ## Atualização automática todo dia
 
 Todo dia, por volta das **7h** (horário de Brasília), o GitHub roda `scripts/atualizar.py`
