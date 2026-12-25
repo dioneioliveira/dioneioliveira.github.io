@@ -1,4 +1,4 @@
-/* Gerado automaticamente por scripts/atualizar.py a cada 2 dias.
+/* Gerado automaticamente por scripts/atualizar.py todo dia.
    Não edite à mão: o conteúdo fixo do site fica em js/config.js. */
 window.AUTO = {
   "videos": [
@@ -12,7 +12,7 @@ window.AUTO = {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 139
+      "views": 141
     },
     {
       "id": "oVGQoarIWKU",
@@ -33,10 +33,10 @@ window.AUTO = {
       "views": 33
     }
   ],
-  "inscritos": 8730,
-  "inscritosData": "11/12/2026",
+  "inscritos": 8760,
+  "inscritosData": "25/12/2026",
   "videosPublicados": 845,
-  "atualizadoEm": "2026-12-25T15:21:37-03:00",
+  "atualizadoEm": "2026-12-25T19:47:46-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -207,13 +207,13 @@ window.AUTO = {
       "id": "fMMRgv_EwdA",
       "titulo": "Desafio 3 pontos turístico 1 - SBS",
       "data": "2026-12-21",
-      "views": 630
+      "views": 631
     },
     {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 10751
+      "views": 10752
     },
     {
       "id": "OOZxq0koNOk",
