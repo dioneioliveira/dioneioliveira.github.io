@@ -391,10 +391,29 @@
       box.innerHTML = '<span class="label">' + rotulo + "</span><b>" + num + '</b><span class="ch-count-sub">' + legenda + "</span>";
     }
 
+    // Barra de progresso da meta (ex.: 1.000 km no Strava). O total vem de AUTO.strava.km
+    function barraMeta(m) {
+      if (!m || !(m.valor > 0)) return "";
+      var st = (window.AUTO && window.AUTO.strava) || {}, un = m.unidade || "km";
+      var fmt = function (n) { return n.toLocaleString("pt-BR", { maximumFractionDigits: 1 }); };
+      var feito = Math.max(0, Number(st.km) || 0), pct = Math.min(100, feito / m.valor * 100);
+      var ini = Date.parse(D.inicio || "2027-01-01T00:00:00-03:00"), fim = Date.parse(D.fim || "2028-01-01T00:00:00-03:00");
+      var agora = Date.now(), esperado = agora <= ini ? 0 : agora >= fim ? m.valor : m.valor * (agora - ini) / (fim - ini);
+      var situacao;
+      if (feito >= m.valor) situacao = "Meta batida!";
+      else if (agora < ini) situacao = "Começa em 1º de janeiro";
+      else { var dif = feito - esperado; situacao = Math.abs(dif) < 1 ? "Bem no ritmo" : dif > 0 ? fmt(dif) + " " + un + " adiantado" : fmt(-dif) + " " + un + " atrasado"; }
+      var marca = esperado > 0 && esperado < m.valor ? '<i class="ch-ritmo" style="left:' + (esperado / m.valor * 100).toFixed(2) + '%" title="Onde era para estar hoje"></i>' : "";
+      return '<div class="ch-meta"><div class="ch-meta-top"><b>' + fmt(feito) + " " + esc(un) + "</b><span>de " + fmt(m.valor) + " " + esc(un) + " · " + Math.floor(pct) + "%</span></div>" +
+        '<div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + m.valor + '" aria-valuenow="' + Math.round(feito) + '"><span style="width:' + pct.toFixed(2) + '%"></span>' + marca + "</div>" +
+        '<div class="ch-meta-bot"><span>' + esc(situacao) + "</span>" + (m.fonte === "strava" ? "<span>Strava" + (st.atualizado ? " · atualizado em " + esc(st.atualizado) : "") + "</span>" : "") + "</div></div>";
+    }
+
     $("#desafioLista").innerHTML = itens.map(function (it, i) {
       var n = i + 1 < 10 ? "0" + (i + 1) : String(i + 1);
       return '<li class="challenge' + (it.destaque ? " challenge-feature" : "") + '"><span class="ch-num" aria-hidden="true">' + n + "</span>" +
         '<span class="ch-kind">' + esc(it.tipo) + "</span><h3>" + esc(it.nome) + "</h3><p>" + esc(it.texto) + "</p>" +
+        barraMeta(it.meta) +
         (it.status || it.video
           ? '<div class="ch-foot">' + (it.status ? '<span class="ch-status">' + esc(it.status) + "</span>" : "") +
             (it.video ? '<button type="button" class="ep-btn" data-video="' + esc(it.video) + '">▶ Ver no vídeo</button>' : "") + "</div>"

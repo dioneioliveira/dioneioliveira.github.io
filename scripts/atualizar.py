@@ -322,6 +322,38 @@ def vitrine_shopee():
     return itens
 
 
+def strava_corridas(ano=2027):
+    """Soma os km corridos no ano pelo Strava (corridas de rua, trilha e esteira).
+    Só roda se os 3 segredos do GitHub existirem: STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN."""
+    cid = os.environ.get("STRAVA_CLIENT_ID", "").strip()
+    sec = os.environ.get("STRAVA_CLIENT_SECRET", "").strip()
+    ref = os.environ.get("STRAVA_REFRESH_TOKEN", "").strip()
+    if not (cid and sec and ref):
+        print("Strava: segredos não configurados; mantendo o total que já está no site.")
+        return None
+    corpo = urllib.parse.urlencode({"client_id": cid, "client_secret": sec,
+                                    "grant_type": "refresh_token", "refresh_token": ref}).encode()
+    with urllib.request.urlopen(urllib.request.Request("https://www.strava.com/oauth/token", data=corpo), timeout=30) as r:
+        token = json.load(r)["access_token"]
+    ini = int(datetime(ano, 1, 1, tzinfo=BRT).timestamp())
+    fim = int(datetime(ano + 1, 1, 1, tzinfo=BRT).timestamp())
+    tipos = {"Run", "TrailRun", "VirtualRun"}
+    metros, n, pagina = 0.0, 0, 1
+    while pagina <= 20:
+        url = "https://www.strava.com/api/v3/athlete/activities?after=%d&before=%d&per_page=200&page=%d" % (ini, fim, pagina)
+        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            lote = json.load(r)
+        for a in lote:
+            if (a.get("sport_type") or a.get("type")) in tipos:
+                metros += float(a.get("distance") or 0)
+                n += 1
+        if len(lote) < 200:
+            break
+        pagina += 1
+    return {"ano": ano, "km": round(metros / 1000, 1), "corridas": n}
+
+
 def main():
     antes = anterior()
     dados = dict(antes)
@@ -361,6 +393,15 @@ def main():
             dados["shopee"] = {"atualizado": agora.strftime("%d/%m/%Y"), "itens": produtos}
     except Exception as e:  # noqa: BLE001
         erros.append("vitrine Shopee: %s" % e)
+
+    try:
+        corridas = strava_corridas(2027)
+        if corridas:
+            corridas["atualizado"] = agora.strftime("%d/%m/%Y")
+            dados["strava"] = corridas
+            print("Strava:", corridas["km"], "km em", corridas["corridas"], "corridas de", corridas["ano"])
+    except Exception as e:  # noqa: BLE001
+        erros.append("Strava: %s" % e)
 
     dados["atualizadoEm"] = agora.strftime("%Y-%m-%dT%H:%M:%S-03:00")
 

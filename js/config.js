@@ -73,13 +73,14 @@ window.SITE = {
        status: "Planejado", "Em preparação", "Gravado", "Concluído"...
        destaque: true deixa o cartão maior (use em um só)
        video: opcional, código do vídeo do YouTube (mostra o botão "Ver no vídeo")
+       meta: opcional, { valor, unidade, fonte: "strava" } mostra a barra de progresso; o total corrido vem de AUTO.strava.km (js/auto.js)
      Para esconder o bloco inteiro: aba "O que aparece" do painel (admin.html) ou apague os itens. */
   desafio2027: {
     lead: "Em 2027 a gente tem dois desafios: correr 1.000 km no ano, tudo validado pelo Strava, e encarar uma corrida do Desafio Braves. Cada etapa vai ser gravada e contada aqui no canal.",
     inicio: "2027-01-01T00:00:00-03:00",
     fim: "2028-01-01T00:00:00-03:00",
     itens: [
-      { destaque: true, tipo: "Meta do ano · Strava", nome: "Correr 1.000 km em 2027", texto: "Mil quilômetros correndo ao longo do ano, tudo registrado e validado pelo Strava. Dá cerca de 2,7 km por dia: sem desculpa e sem preguiça.", status: "Planejado" },
+      { destaque: true, tipo: "Meta do ano · Strava", nome: "Correr 1.000 km em 2027", texto: "Mil quilômetros correndo ao longo do ano, tudo registrado e validado pelo Strava. Dá cerca de 2,7 km por dia: sem desculpa e sem preguiça.", status: "Planejado", meta: { valor: 1000, unidade: "km", fonte: "strava" } },
       { tipo: "Prova", nome: "Desafio Braves", texto: "Correr uma prova do Desafio Braves, com vocês junto do treino até a linha de chegada.", status: "Planejado" }
     ]
   },

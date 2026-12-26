@@ -36,6 +36,12 @@ window.AUTO = {
   "inscritos": 8760,
   "inscritosData": "25/12/2026",
   "videosPublicados": 845,
+  "strava": {
+    "ano": 2027,
+    "km": 0,
+    "corridas": 0,
+    "atualizado": "25/12/2026"
+  },
   "atualizadoEm": "2026-12-25T19:47:46-03:00",
   "shopee": {
     "atualizado": "23/12/2026",

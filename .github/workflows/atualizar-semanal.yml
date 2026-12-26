@@ -26,7 +26,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Buscar vídeos e inscritos no YouTube
+      - name: Buscar vídeos, inscritos e km do Strava
+        env:
+          # Segredos opcionais (Settings > Secrets and variables > Actions). Sem eles, o Strava é ignorado.
+          STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
+          STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
+          STRAVA_REFRESH_TOKEN: ${{ secrets.STRAVA_REFRESH_TOKEN }}
         run: python3 scripts/atualizar.py
 
       - name: Salvar e publicar
