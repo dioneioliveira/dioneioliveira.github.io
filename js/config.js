@@ -81,7 +81,7 @@ window.SITE = {
     fim: "2028-01-01T00:00:00-03:00",
     itens: [
       { destaque: true, tipo: "Meta do ano · Strava", nome: "Correr 1.000 km em 2027", texto: "Mil quilômetros correndo ao longo do ano, tudo registrado e validado pelo Strava. Dá cerca de 2,7 km por dia: sem desculpa e sem preguiça.", status: "Planejado", meta: { valor: 1000, unidade: "km", fonte: "strava" } },
-      { tipo: "Prova", nome: "Desafio Braves", texto: "Correr uma prova do Desafio Braves, com vocês junto do treino até a linha de chegada.", status: "Planejado" }
+      { tipo: "Prova · data a definir em 2027", nome: "Desafio Braves", texto: "Correr uma prova do Desafio Braves. A data ainda vai ser definida, mas já vem aí uma série de treinos no canal para chegar preparado.", status: "Data pendente" }
     ]
   },
 
