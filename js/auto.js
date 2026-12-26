@@ -6,19 +6,19 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 109
+      "views": 111
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 141
+      "views": 144
     },
     {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
-      "views": 21
+      "views": 23
     },
     {
       "id": "seGkceVtZT8",
@@ -34,7 +34,7 @@ window.AUTO = {
     }
   ],
   "inscritos": 8760,
-  "inscritosData": "25/12/2026",
+  "inscritosData": "26/12/2026",
   "videosPublicados": 845,
   "strava": {
     "ano": 2027,
@@ -42,7 +42,7 @@ window.AUTO = {
     "corridas": 0,
     "atualizado": "25/12/2026"
   },
-  "atualizadoEm": "2026-12-25T19:47:46-03:00",
+  "atualizadoEm": "2026-12-26T13:19:02-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -213,61 +213,61 @@ window.AUTO = {
       "id": "fMMRgv_EwdA",
       "titulo": "Desafio 3 pontos turístico 1 - SBS",
       "data": "2026-12-21",
-      "views": 631
+      "views": 633
     },
     {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 10752
+      "views": 10755
     },
     {
       "id": "OOZxq0koNOk",
       "titulo": "E por isso que a gente grava vídeo #humor #react",
       "data": "2026-12-12",
-      "views": 290
+      "views": 292
     },
     {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1559
+      "views": 1561
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13616
+      "views": 13622
     },
     {
       "id": "rNraUs5IWTo",
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
-      "views": 2322
+      "views": 2326
     },
     {
       "id": "6egvCdLNIvs",
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
-      "views": 1817
+      "views": 1819
     },
     {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1232
+      "views": 1234
     },
     {
       "id": "aneQ9-tAx2w",
       "titulo": "Meu filho VIROU CAPIVARA no Parque Barigui! 😱🦫 #shorts #capivara #curitiba",
       "data": "2026-11-08",
-      "views": 1217
+      "views": 1219
     },
     {
       "id": "0dNYV8zO_kE",
       "titulo": "Quem não tem moto caça com bicicleta #manobras #bike #saltocombike",
       "data": "2026-11-01",
-      "views": 109
+      "views": 110
     }
   ],
   "mapa": [
