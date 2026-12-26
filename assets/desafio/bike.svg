@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Bicicleta maluca"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A0609"/><stop offset="1" stop-color="#0B0B0B"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern></defs><rect width="320" height="240" fill="url(#g)"/><rect width="320" height="240" fill="url(#p)"/>
+<g fill="none" stroke="#F4F4F4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="90" cy="158" r="42"/><circle cx="232" cy="158" r="42"/>
+<path d="M90 158 L140 94 H196 L232 158 M140 94 L156 158 H90 M156 158 L196 94 M130 80 H156 M196 94 L184 64 H212"/></g>
+<g fill="#E10613"><circle cx="90" cy="158" r="7"/><circle cx="232" cy="158" r="7"/></g>
+<path d="M118 62 l10 -22 l10 22 z" fill="#FFD21F"/><path d="M146 52 l8 -16 l8 16 z" fill="#E10613"/>
+<path d="M30 204 h260" stroke="#E10613" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 12"/>
+<g stroke="#FFD21F" stroke-width="5" stroke-linecap="round"><path d="M268 70 v22 M257 81 h22"/><path d="M40 70 v14 M33 77 h14"/></g></svg>

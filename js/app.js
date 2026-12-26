@@ -409,16 +409,25 @@
         '<div class="ch-meta-bot"><span>' + esc(situacao) + "</span>" + (m.fonte === "strava" ? "<span>Strava" + (st.atualizado ? " · atualizado em " + esc(st.atualizado) : "") + "</span>" : "") + "</div></div>";
     }
 
-    $("#desafioLista").innerHTML = itens.map(function (it, i) {
-      var n = i + 1 < 10 ? "0" + (i + 1) : String(i + 1);
-      return '<li class="challenge' + (it.destaque ? " challenge-feature" : "") + '"><span class="ch-num" aria-hidden="true">' + n + "</span>" +
-        '<span class="ch-kind">' + esc(it.tipo) + "</span><h3>" + esc(it.nome) + "</h3><p>" + esc(it.texto) + "</p>" +
-        barraMeta(it.meta) +
-        (it.status || it.video
-          ? '<div class="ch-foot">' + (it.status ? '<span class="ch-status">' + esc(it.status) + "</span>" : "") +
+    // Caixinha dos desafios que são um evento: pendente ou concluído
+    function caixinha(it) {
+      var ok = it.feito === true;
+      return '<div class="ch-check' + (ok ? " is-done" : "") + '"><span class="ch-box" role="checkbox" aria-checked="' + ok + '" aria-disabled="true" aria-label="' + (ok ? "Concluído" : "Pendente") + '"></span>' +
+        '<span class="ch-check-txt"><b>' + (ok ? "Concluído" : "Pendente") + "</b>" + (it.data ? "<small>Data: " + esc(it.data) + "</small>" : "") + "</span></div>";
+    }
+
+    $("#desafioLista").innerHTML = itens.map(function (it) {
+      var tem = it.meta && it.meta.valor > 0, evento = !tem && ("feito" in it || it.data);
+      return '<li class="challenge' + (it.destaque ? " challenge-feature" : "") + (it.imagem ? "" : " no-art") + '">' +
+        (it.imagem ? '<div class="ch-art"><img src="' + esc(it.imagem) + '" alt="" loading="lazy" decoding="async"></div>' : "") +
+        '<div class="ch-body"><span class="ch-kind">' + esc(it.tipo) + "</span><h3>" + esc(it.nome) + "</h3>" +
+        (it.detalhe ? "<p>" + esc(it.detalhe) + "</p>" : "") +
+        (tem ? barraMeta(it.meta) : "") + (evento ? caixinha(it) : "") +
+        (it.serie || it.video
+          ? '<div class="ch-foot">' + (it.serie ? '<span class="ch-status">Série no canal</span>' : "") +
             (it.video ? '<button type="button" class="ep-btn" data-video="' + esc(it.video) + '">▶ Ver no vídeo</button>' : "") + "</div>"
           : "") +
-        "</li>";
+        "</div></li>";
     }).join("");
   })();
 

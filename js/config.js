@@ -67,21 +67,28 @@ window.SITE = {
   ],
 
   /* DESAFIO 2027: bloco logo depois da roleta, com contagem e os desafios do ano.
-     lead: texto de apresentação · inicio/fim: datas da contagem (um ano inteiro de desafio).
+     lead: frase curta de apresentação · inicio/fim: datas da contagem (um ano inteiro de desafio).
      Cada item de "itens":
-       nome, tipo (etiqueta pequena), texto (uma ou duas frases),
-       status: "Planejado", "Em preparação", "Gravado", "Concluído"...
-       destaque: true deixa o cartão maior (use em um só)
+       nome, tipo (etiqueta pequena), imagem (arquivo em assets/desafio/; pode trocar por uma foto sua)
+       Desafio que dá para MEDIR: meta: { valor: 1000, unidade: "km", fonte: "strava" } mostra a barra de progresso
+         (o total corrido vem de AUTO.strava.km, em js/auto.js).
+       Desafio que é um evento: feito: false (pendente) ou true (concluído) e data: "A definir" mostram a caixinha.
+       serie: true põe a etiqueta "Série no canal" · detalhe: uma frase curta opcional
+       destaque: true deixa o cartão em largura total (use em um só)
        video: opcional, código do vídeo do YouTube (mostra o botão "Ver no vídeo")
-       meta: opcional, { valor, unidade, fonte: "strava" } mostra a barra de progresso; o total corrido vem de AUTO.strava.km (js/auto.js)
      Para esconder o bloco inteiro: aba "O que aparece" do painel (admin.html) ou apague os itens. */
   desafio2027: {
-    lead: "Em 2027 a gente tem dois desafios: correr 1.000 km no ano, tudo validado pelo Strava, e encarar uma corrida do Desafio Braves. Cada etapa vai ser gravada e contada aqui no canal.",
+    lead: "As metas e os eventos de 2027, do começo ao fim, aqui no canal.",
     inicio: "2027-01-01T00:00:00-03:00",
     fim: "2028-01-01T00:00:00-03:00",
     itens: [
-      { destaque: true, tipo: "Meta do ano · Strava", nome: "Correr 1.000 km em 2027", texto: "Mil quilômetros correndo ao longo do ano, tudo registrado e validado pelo Strava. Dá cerca de 2,7 km por dia: sem desculpa e sem preguiça.", status: "Planejado", meta: { valor: 1000, unidade: "km", fonte: "strava" } },
-      { tipo: "Prova · data a definir em 2027", nome: "Desafio Braves", texto: "Correr uma prova do Desafio Braves. A data ainda vai ser definida, mas já vem aí uma série de treinos no canal para chegar preparado.", status: "Data pendente" }
+      { destaque: true, tipo: "Meta do ano · Strava", nome: "Correr 1.000 km", imagem: "assets/desafio/corrida.svg",
+        detalhe: "Tudo validado pelo Strava.", meta: { valor: 1000, unidade: "km", fonte: "strava" } },
+      { tipo: "Prova", nome: "Desafio Braves", imagem: "assets/desafio/bandeira.svg", serie: true, feito: false, data: "A definir" },
+      { tipo: "Evento · Indaial", nome: "Bike Maluca", imagem: "assets/desafio/bike.svg", serie: true, feito: false, data: "A definir",
+        detalhe: "Carrinho alegórico para construir." },
+      { tipo: "Evento · Indaial", nome: "Descida Maluca", imagem: "assets/desafio/carrinho.svg", serie: true, feito: false, data: "A definir",
+        detalhe: "Carrinho alegórico para construir." }
     ]
   },
 
