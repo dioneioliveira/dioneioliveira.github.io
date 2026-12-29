@@ -18,23 +18,17 @@ window.AUTO = {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
-      "views": 24
+      "views": 25
     },
     {
       "id": "seGkceVtZT8",
       "titulo": "QUASE NÃO CONSEGUI! 5KM DE PURA SUBIDA EM ARAUCÁRIA",
       "data": "2026-11-13",
       "views": 21
-    },
-    {
-      "id": "kvB96yKkHc8",
-      "titulo": "Minha meia maratona sem prova, sem público e sem desculpa (1:52:58)",
-      "data": "2026-11-08",
-      "views": 33
     }
   ],
   "inscritos": 8770,
-  "inscritosData": "28/12/2026",
+  "inscritosData": "29/12/2026",
   "videosPublicados": 845,
   "strava": {
     "ano": 2027,
@@ -42,7 +36,7 @@ window.AUTO = {
     "corridas": 0,
     "atualizado": "25/12/2026"
   },
-  "atualizadoEm": "2026-12-28T17:47:30-03:00",
+  "atualizadoEm": "2026-12-29T14:56:41-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -210,22 +204,28 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "S8HRWJTe28g",
+      "titulo": "Quem é mais rápido de minimoto?",
+      "data": "2026-12-29",
+      "views": 1168
+    },
+    {
       "id": "qbwdDVKcdzk",
       "titulo": "Se liga no controle do menino",
       "data": "2026-12-27",
-      "views": 13004
+      "views": 16430
     },
     {
       "id": "h-XrcXk5n98",
       "titulo": "A família de vcs também competem por deizão no natal? 🎄",
       "data": "2026-12-26",
-      "views": 1738
+      "views": 1803
     },
     {
       "id": "fMMRgv_EwdA",
       "titulo": "Desafio 3 pontos turístico 1 - SBS",
       "data": "2026-12-21",
-      "views": 638
+      "views": 639
     },
     {
       "id": "FeOFoO3TaEU",
@@ -243,13 +243,13 @@ window.AUTO = {
       "id": "7kE2ftiejNY",
       "titulo": "Essa doeu #monimoto #velocross #humor",
       "data": "2026-12-10",
-      "views": 1563
+      "views": 1564
     },
     {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13624
+      "views": 13626
     },
     {
       "id": "rNraUs5IWTo",
@@ -267,7 +267,7 @@ window.AUTO = {
       "id": "x5HAlbPCw-Q",
       "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
       "data": "2026-11-15",
-      "views": 1237
+      "views": 1238
     }
   ],
   "mapa": [
@@ -320,6 +320,7 @@ window.AUTO = {
     "OOZxq0koNOk",
     "QCZZIPjLC6s",
     "QOQNJqPerm4",
+    "S8HRWJTe28g",
     "To6LGComR1I",
     "V1_XdDOT1wc",
     "VktrnwkYI6Y",
