@@ -6,29 +6,23 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 118
+      "views": 120
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 148
+      "views": 152
     },
     {
       "id": "oVGQoarIWKU",
       "titulo": "Quem quer fazer tudo não é bom em nada! Parque da Samae",
       "data": "2026-11-21",
       "views": 25
-    },
-    {
-      "id": "seGkceVtZT8",
-      "titulo": "QUASE NÃO CONSEGUI! 5KM DE PURA SUBIDA EM ARAUCÁRIA",
-      "data": "2026-11-13",
-      "views": 21
     }
   ],
   "inscritos": 8770,
-  "inscritosData": "29/12/2026",
+  "inscritosData": "30/12/2026",
   "videosPublicados": 845,
   "strava": {
     "ano": 2027,
@@ -36,7 +30,7 @@ window.AUTO = {
     "corridas": 0,
     "atualizado": "25/12/2026"
   },
-  "atualizadoEm": "2026-12-29T14:56:41-03:00",
+  "atualizadoEm": "2026-12-30T14:39:27-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -204,34 +198,40 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "7xdO02txjIk",
+      "titulo": "Valendo um sorvete",
+      "data": "2026-12-30",
+      "views": 1136
+    },
+    {
       "id": "S8HRWJTe28g",
       "titulo": "Quem é mais rápido de minimoto?",
       "data": "2026-12-29",
-      "views": 1168
+      "views": 1280
     },
     {
       "id": "qbwdDVKcdzk",
       "titulo": "Se liga no controle do menino",
       "data": "2026-12-27",
-      "views": 16430
+      "views": 16649
     },
     {
       "id": "h-XrcXk5n98",
       "titulo": "A família de vcs também competem por deizão no natal? 🎄",
       "data": "2026-12-26",
-      "views": 1803
+      "views": 1857
     },
     {
       "id": "fMMRgv_EwdA",
       "titulo": "Desafio 3 pontos turístico 1 - SBS",
       "data": "2026-12-21",
-      "views": 639
+      "views": 641
     },
     {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 10761
+      "views": 10762
     },
     {
       "id": "OOZxq0koNOk",
@@ -249,7 +249,7 @@ window.AUTO = {
       "id": "DdJmsyWzW6Y",
       "titulo": "#tomepoeira #velocross",
       "data": "2026-12-06",
-      "views": 13626
+      "views": 13627
     },
     {
       "id": "rNraUs5IWTo",
@@ -313,6 +313,7 @@ window.AUTO = {
     "5qBQrs54464",
     "6egvCdLNIvs",
     "7kE2ftiejNY",
+    "7xdO02txjIk",
     "D6YO52AXLQA",
     "DdJmsyWzW6Y",
     "FeOFoO3TaEU",
