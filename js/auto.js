@@ -22,7 +22,7 @@ window.AUTO = {
     }
   ],
   "inscritos": 8770,
-  "inscritosData": "30/12/2026",
+  "inscritosData": "31/12/2026",
   "videosPublicados": 845,
   "strava": {
     "ano": 2027,
@@ -30,7 +30,7 @@ window.AUTO = {
     "corridas": 0,
     "atualizado": "25/12/2026"
   },
-  "atualizadoEm": "2026-12-30T14:39:27-03:00",
+  "atualizadoEm": "2026-12-31T14:51:57-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -198,28 +198,34 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "iIVYR_-huW4",
+      "titulo": "Caíram de leve",
+      "data": "2026-12-31",
+      "views": 726
+    },
+    {
       "id": "7xdO02txjIk",
       "titulo": "Valendo um sorvete",
       "data": "2026-12-30",
-      "views": 1136
+      "views": 1376
     },
     {
       "id": "S8HRWJTe28g",
       "titulo": "Quem é mais rápido de minimoto?",
       "data": "2026-12-29",
-      "views": 1280
+      "views": 1320
     },
     {
       "id": "qbwdDVKcdzk",
       "titulo": "Se liga no controle do menino",
       "data": "2026-12-27",
-      "views": 16649
+      "views": 16672
     },
     {
       "id": "h-XrcXk5n98",
       "titulo": "A família de vcs também competem por deizão no natal? 🎄",
       "data": "2026-12-26",
-      "views": 1857
+      "views": 1874
     },
     {
       "id": "fMMRgv_EwdA",
@@ -231,7 +237,7 @@ window.AUTO = {
       "id": "FeOFoO3TaEU",
       "titulo": "Me arrependi 🤕",
       "data": "2026-12-20",
-      "views": 10762
+      "views": 10764
     },
     {
       "id": "OOZxq0koNOk",
@@ -262,12 +268,6 @@ window.AUTO = {
       "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
       "data": "2026-11-16",
       "views": 1821
-    },
-    {
-      "id": "x5HAlbPCw-Q",
-      "titulo": "Hoje foi dia de esportes diferentes #beachtennislife #ecoparquesamae #saobentodosul #esportes",
-      "data": "2026-11-15",
-      "views": 1238
     }
   ],
   "mapa": [
@@ -330,6 +330,7 @@ window.AUTO = {
     "b-KreP1RnjM",
     "fMMRgv_EwdA",
     "h-XrcXk5n98",
+    "iIVYR_-huW4",
     "kvB96yKkHc8",
     "o-V3oavSbZE",
     "oVGQoarIWKU",
