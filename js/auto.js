@@ -6,13 +6,13 @@ window.AUTO = {
       "id": "To6LGComR1I",
       "titulo": "QUANTO CUSTA RODAR NO METANOL? MEDIMOS O CONSUMO! Série Rumo ao Pódio\"",
       "data": "2026-12-14",
-      "views": 120
+      "views": 123
     },
     {
       "id": "5qBQrs54464",
       "titulo": "Motor CG 150 de 204cc a metanol: ficamos sem combustível! EP11 - Serie Rumo ao Pódio - temp. 2026",
       "data": "2026-12-05",
-      "views": 152
+      "views": 156
     },
     {
       "id": "oVGQoarIWKU",
@@ -22,7 +22,7 @@ window.AUTO = {
     }
   ],
   "inscritos": 8770,
-  "inscritosData": "31/12/2026",
+  "inscritosData": "01/01/2027",
   "videosPublicados": 845,
   "strava": {
     "ano": 2027,
@@ -30,7 +30,7 @@ window.AUTO = {
     "corridas": 0,
     "atualizado": "25/12/2026"
   },
-  "atualizadoEm": "2026-12-31T14:51:57-03:00",
+  "atualizadoEm": "2027-01-01T15:10:27-03:00",
   "shopee": {
     "atualizado": "23/12/2026",
     "itens": [
@@ -198,22 +198,28 @@ window.AUTO = {
   },
   "shorts": [
     {
+      "id": "-J58mCUxkm0",
+      "titulo": "Será que dá pra colocar mais um esporte no canal?",
+      "data": "2027-01-01",
+      "views": 359
+    },
+    {
       "id": "iIVYR_-huW4",
       "titulo": "Caíram de leve",
       "data": "2026-12-31",
-      "views": 726
+      "views": 1096
     },
     {
       "id": "7xdO02txjIk",
       "titulo": "Valendo um sorvete",
       "data": "2026-12-30",
-      "views": 1376
+      "views": 1443
     },
     {
       "id": "S8HRWJTe28g",
       "titulo": "Quem é mais rápido de minimoto?",
       "data": "2026-12-29",
-      "views": 1320
+      "views": 1327
     },
     {
       "id": "qbwdDVKcdzk",
@@ -262,12 +268,6 @@ window.AUTO = {
       "titulo": "E a motoca ta de volta ao canal #motopreprada #preparação #velocross @Blmotosracing94",
       "data": "2026-11-22",
       "views": 2328
-    },
-    {
-      "id": "6egvCdLNIvs",
-      "titulo": "Valendo uma bota de velocross #desafio #basketball #esportes",
-      "data": "2026-11-16",
-      "views": 1821
     }
   ],
   "mapa": [
@@ -309,6 +309,7 @@ window.AUTO = {
     }
   ],
   "mapaVistos": [
+    "-J58mCUxkm0",
     "0dNYV8zO_kE",
     "5qBQrs54464",
     "6egvCdLNIvs",
